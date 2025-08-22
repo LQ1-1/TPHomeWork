@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>rresource/TetrisPiece_log.png</file>
+        <file>rresource/cjdl.png</file>
+        <file>rresource/congratulate.png</file>
+        <file>rresource/congratulate1.png</file>
+        <file>rresource/glass2.png</file>
+        <file>rresource/glass3.png</file>
+        <file>rresource/crack.wav</file>
+        <file>rresource/crack1.wav</file>
+        <file>rresource/good_job.png</file>
+        <file>rresource/DasBoat_S.wav</file>
+        <file>rresource/Pause_S.wav</file>
+    </qresource>
+</RCC>
